@@ -1,0 +1,30 @@
+{
+  "autoTeamBalance": true,
+  "teamBalanceIntervalSeconds": 5,
+  "autoStart": true,
+  "countdownSeconds": 30,
+  "requireAllPlayerSlotsFilled": true,
+  "minimumPlayersToStart": 2,
+  "reminderIntervalSeconds": 10,
+  "greetingEnabled": true,
+  "greetingMessage": "Welcome, {player}!",
+  "announceCountdown": true,
+  "countdownStartedMessage": "All player slots are filled and everyone is ready. Starting in {seconds} seconds.",
+  "countdownTickMessage": "Game starts in {seconds} seconds.",
+  "notReadyMessage": "Not ready yet: {players}. Please ready up.",
+  "unknownRating": 1000,
+  "announceAtSeconds": [
+    20,
+    10,
+    5,
+    4,
+    3,
+    2,
+    1
+  ],
+  "civilizationChatEnabled": true,
+  "civilizationSelectionList1": "1 Athenians, 2 Britons, 3 Carthaginians, 4 Gauls, 5 Germans, 6 Han, 7 Iberians, 8 Kushites,",
+  "civilizationSelectionList2": "9 Macedonians, 10 Mauryans, 11 Persians, 12 Ptolemies, 13 Romans, 14 Seleucids, 15 Spartans, 16 Random.",
+  "civilizationSelectedMessage": "{player} selected {civilization} (#{number}).",
+  "announceVictoryConditionsInGame": true
+}

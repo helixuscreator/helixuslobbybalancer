@@ -1,0 +1,10 @@
+{
+  "name": "helixuslobbybalancer",
+  "version": "0.1.49",
+  "label": "HelixusLobbyBalancer",
+  "description": "Rating-balanced teams, team-colored palettes, civilization chat selection, ready reminders, automatic countdown/start, and host match-chat moderation.",
+  "ignoreInCompatibilityChecks": true,
+  "dependencies": [
+    "0ad>=0.0.26"
+  ]
+}
